@@ -62,13 +62,6 @@ A real-time 3D world you can walk through.<br>
 
 **salihsungur.com** itself is a 3D portfolio: Three.js scenes with real physics, an English version, and a PHP admin panel that drives all content.
 
-## Open source
-
-Pull requests to [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent):
-
-- [Let users cancel a model download](https://github.com/NousResearch/hermes-agent/pull/171621)
-- [Stage local audio and video clips by path instead of a 64 MiB HTTP upload](https://github.com/NousResearch/hermes-agent/pull/171696)
-
 ## Stack
 
 **Mobile and front end** · Flutter, Dart, React, Expo, JavaScript, TypeScript, HTML, CSS, Tailwind CSS, Three.js<br>
